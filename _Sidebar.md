@@ -1,10 +1,14 @@
 <ul>
  <li>[[Home]]</li>
  <li>[[Architecture]]</li>
- <li>[[Guidelines]]
+ <li>
+<details>
+  <summary>[[Guidelines]]</summary>
+  
   <ul>
    <li>[[Contribute to coding]]</li>
    <li>[[Contribute to wiki]]</li>
   </ul>
- </li>
+</details>
+</li>
 </ul>
