@@ -21,7 +21,7 @@ Depending on the application you want to run, you will need to run different com
 
 ### Latest releases
 
-SAFE is still in alpha. Current release is 0.1-alpha.9.
+SAFE is still in alpha. Current release is [![GitHub version](https://img.shields.io/github/v/release/ReliefApplications/emrs-safe-frontend)](https://img.shields.io/github/v/release/ReliefApplications/emrs-safe-frontend).
 
 Please note that SAFE is under development and can evolve quickly, leading to some breaking changes.
 
