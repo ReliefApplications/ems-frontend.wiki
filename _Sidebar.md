@@ -1,6 +1,16 @@
 <ul>
  <li>[[Home]]</li>
- <li>[[Architecture]]</li>
+<li>
+<details>
+  <summary>[[Architecture]]</summary>
+  <ul>
+   <li>[[Front-Office]]</li>
+   <li>[[Back-Office]]</li>
+   <li>[[SAFE library]]</li>
+   <li>[[Web elements]]</li>
+  </ul>
+</details>
+</li>
 <li>
 <details>
   <summary>[[Design Principles]]</summary>
