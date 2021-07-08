@@ -20,7 +20,7 @@
 </li>
 <li>
 <details>
-  <summary>[[Integrations]]</summary>
+  <summary>[[CI / CD]]</summary>
   <ul>
    <li>[[CodeQL]]</li>
    <li>[[Storybook]]</li>
