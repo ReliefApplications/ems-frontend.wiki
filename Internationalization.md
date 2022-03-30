@@ -75,4 +75,14 @@ Features of this extension:
 - Annotate translation keys with values: if the translation key is found in the translation files, the value will appear in your current file:
 ![Capture d’écran 2022-03-30 à 18 30 56](https://user-images.githubusercontent.com/50317271/160885390-801e3723-7196-4429-8ffb-f6ebb41f7c49.png)
 
+## Test file
+
+It is not required to work on test file. This file will automatically be completed, whenever a new commit is created.
+
+The command that will do the trick is:
+```
+npm run check-i18n
+```
+It can be executed manually if needed.
+
 
