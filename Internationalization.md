@@ -4,6 +4,8 @@ Internationalization in SAFE front-end code relies on [Angular Internationalizat
 
 Angular is using [ngx-translate](http://www.ngx-translate.com/) library in order to provide translations of content, and switch between them.
 
+During development, you should avoid putting any static text in a component or a service. All content must use Internationalization.
+
 Angular can be translated in different ways. This page explains the solution we agreed on for SAFE platform.
 
 # Structure
