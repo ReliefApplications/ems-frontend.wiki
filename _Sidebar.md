@@ -25,6 +25,7 @@
   <ul>
    <li>[[Contribute to coding]]</li>
    <li>[[Contribute to wiki]]</li>
+   <li>[[Internationalization]]</li>
   </ul>
 </details>
 </li>
